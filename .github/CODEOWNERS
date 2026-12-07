@@ -1,10 +1,10 @@
 # Dependencies
 ## JS
-package-lock.json @SebastianKapunkt @mostafa-anm
+package-lock.json @SebastianKapunkt @matteobu
 ## Python
-pyproject.toml @herrbenesch
-Pipfile.lock @herrbenesch
+pyproject.toml @herrbenesch @jkhlr
+Pipfile.lock @herrbenesch @jkhlr
 ## GitHub Actions
-.github/workflows/ci.yml @herrbenesch
-.github/workflows/release.yml @herrbenesch
-.github/workflows/actions.lock @herrbenesch
+.github/workflows/ci.yml @herrbenesch @jkhlr
+.github/workflows/release.yml @herrbenesch @jkhlr
+.github/workflows/actions.lock @herrbenesch @jkhlr
