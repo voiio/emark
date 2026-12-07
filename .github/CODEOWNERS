@@ -1,6 +1,6 @@
 # Dependencies
 ## JS
-package-lock.json @SebastianKapunkt @mostafa-anm
+package-lock.json @SebastianKapunkt @matteobu
 ## Python
 pyproject.toml @herrbenesch @jkhlr
 Pipfile.lock @herrbenesch @jkhlr
